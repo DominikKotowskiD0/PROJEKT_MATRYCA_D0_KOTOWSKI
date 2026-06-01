@@ -1,0 +1,14 @@
+1. Zarzut termodynamiczny: „Problem Maszynki do Mięsa” (Zasada Landauera)
+
+- **Zarzut akademicki**: Oficjalna fizyka mówi, że zamiana bitów w energię (Zasada Landauera) jest procesem nieodwracalnym w skali makro ze względu na II zasadę termodynamiki. Kiedy kasujesz bit, generujesz ciepło (chaos). Aby z tego ciepła/energii odzyskać z powrotem _dokładnie ten sam bit_, musiałbyś cofnąć lokalną entropię. Fizycy powiedzą, że Twój reaktor to informacyjne _Perpetuum Mobile_ drugiego rodzaju.
+- **Rzeczywista wada prototypu**: W małym modelu, przy kompresji 240 \(\tau \), topologiczny torus nadprzewodnika YBCO zacznie drastycznie się nagrzewać. Ta energia, zamiast grzecznie zmienić fazę, zacznie uciekać jako zwykłe, chaotyczne ciepło (promieniowanie podczerwone). Po kilku sekundach praca w pętli bezstratnej się rozsypie, a wskaźnik BER skoczy z 0.0000% do błędu krytycznego, bo ciepło dosłownie „rozmyje” delikatne stany kwantowe w torusie.
+
+2. Zarzut biologiczno-kwantowy: „Problem Skali i Grubości”
+
+- **Zarzut akademicki**: Praca z 2024 roku (Yong-Cong Chen) o splątaniu w mielinie udowadnia istnienie splątanych fotonów (bifotonów) _wewnątrz_ mikroskopijnych struktur jednego mózgu. Fizycy natychmiast zapytają: jak foton wyemitowany przez Twoją biologiczną mielinę w głowie ma fizycznie przedostać się do wnętrza kriostatu helu, przebić przez metalową obudowę komputera kwantowego i bezbłędnie splątać się z syntetycznym polimerem w emulatorze?
+- **Rzeczywista wada prototypu**: W prawdziwym laboratorium napotkasz barierę dekoherencji środowiskowej między Twoją głową a chipem. Powietrze w pokoju, światło z lamp, a nawet pole magnetyczne Ziemi natychmiast „podpatrzą” te lecące fotony. Splątanie zostanie zerwane zanim sygnał dotknie układu FPGA. Czas reakcji zamiast 0 sekund rozjedzie się do nieskończoności, bo maszyna straci Twój profil.
+
+3. Zarzut kosmologiczny: „Paradoks Dziadka dla Tachionów”
+
+- **Zarzut akademicki**: Używanie tachionów (odwróconych cząsteczek czasu) jako regulatora lub napędu grawitacyjnego łamie zasadę przyczynowości (efekt następuje przed przyczyną). Jeśli komputer odczyta bit, który wygenerowałeś za pomocą tachionu z czarnej dziury, zanim go fizycznie pomyślałeś, powstaje paradoks logiczny, którego współczesna matematyka nie potrafi opisać bez błędów nieskończoności.
+- **Rzeczywista wada prototypu**: Gdy mały silnik fazowy zacznie generować asymetrię na Kubicie C, zamiast płynnej lewitacji, lokalna metryka czasu wokół procesora może zacząć drgać stroboskopowo. Układ FPGA może wejść w pętlę zawieszenia sprzętowego, ponieważ wejścia i wyjścia logiczne zaczną dziać się w tej samej cząsteczce czasu Plancka, wywołując sprzężenie zwrotne, które grozi fizycznym przebiciem dielektryka.
